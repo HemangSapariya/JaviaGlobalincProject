@@ -542,7 +542,7 @@ function App() {
 
   <a
     className="instagram"
-    href="https://www.instagram.com/javia_globle_inc/"
+    href="https://www.instagram.com/javia_global_inc/"
     target="_blank"
     rel="noopener noreferrer"
   >
