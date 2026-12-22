@@ -551,6 +551,7 @@ function App() {
 
   <a
     className="facebook"
+    href="https://www.facebook.com/share/19uPfr7NwP/"
     target="_blank"
     rel="noopener noreferrer"
   >
@@ -559,6 +560,7 @@ function App() {
 
   <a
     className="linkedin"
+    href="https://www.linkedin.com/in/javia-global-export-import-559820452"
     target="_blank"
     rel="noopener noreferrer"
   >
